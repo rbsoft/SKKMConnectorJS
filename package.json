@@ -1,5 +1,5 @@
 {
-  "name": "skkmconnectorjs",
+  "name": "RBSoftSkkm",
   "version": "1.0.0",
   "description": "JavaScript-коннектор к Серверу ККМ (без TypeScript).",
   "type": "module",
@@ -8,7 +8,13 @@
     "src",
     "README.md"
   ],
-  "keywords": ["kkm", "kkt", "fiscal", "cashregister", "ofd"],
+  "keywords": [
+    "kkm",
+    "kkt",
+    "fiscal",
+    "cashregister",
+    "ofd"
+  ],
   "license": "MIT",
   "devDependencies": {
     "documentation": "^14.0.3"

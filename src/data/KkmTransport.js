@@ -40,7 +40,7 @@ export class KkmTransport {
     }
     async send(method, relativeUrl, body, useBasicAuth) {
         if (this.disposed) {
-            return this.failResult(-1, "Коннектор закрыт. Создайте новый ServerKkm.");
+            return this.failResult(-1, "Коннектор закрыт. Создайте новый SkkmConnector.");
         }
         if (!this.host || this.host.trim().length === 0 || this.port < 1 || this.port > 65535) {
             return this.failResult(-1, "Укажите Host и Port сервера ККМ.");
@@ -54,8 +54,6 @@ export class KkmTransport {
         const timeoutMs = this.timeoutMs > 0 ? this.timeoutMs : DEFAULT_TIMEOUT_MS;
         const timeoutController = new AbortController();
         const timeoutHandle = setTimeout(() => timeoutController.abort(), timeoutMs);
-        // Отдельный контроллер под ручную отмену через cancelCurrent() —
-        // хранится на транспорте, чтобы ServerKkm.cancel() мог его найти.
         const cancelController = new AbortController();
         this.currentAbort = cancelController;
         const signal = anySignal([timeoutController.signal, cancelController.signal]);

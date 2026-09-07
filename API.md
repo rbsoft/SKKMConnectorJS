@@ -1,4 +1,4 @@
-# skkmconnectorjs - документация по API
+# RBSoftSkkm - документация по API
 
 - Базовый путь вебсервиса: `/PrintService/api/v4`
 - Транспорт: HTTP или HTTPS (`UseHttps = true`), порт по умолчанию `4398`

@@ -1,4 +1,4 @@
-export { ServerKkm } from "./core/ServerKkm.js";
+export { SkkmConnector } from "./core/SkkmConnector.js";
 export { Cashier } from "./dto/Cashier.js";
 export { Correction105Taxes } from "./dto/Correction105Taxes.js";
 export { CorrectionData } from "./dto/CorrectionData.js";
