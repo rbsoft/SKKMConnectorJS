@@ -1,0 +1,29 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="512" height="512" rx="96" fill="#F0DB4F"/>
+
+  <!-- квитанция -->
+  <path d="M164 108
+           h184
+           a8 8 0 0 1 8 8
+           v208
+           l-16 14 l-16 -14 l-16 14 l-16 -14 l-16 14 l-16 -14 l-16 14 l-16 -14 l-16 14 l-16 -14 l-16 14 l-16 -14
+           v-208
+           a8 8 0 0 1 8 -8 z"
+        fill="#2B2B24"/>
+
+  <!-- строки текста на квитанции -->
+  <rect x="188" y="146" width="136" height="10" rx="5" fill="#F0DB4F"/>
+  <rect x="188" y="172" width="100" height="10" rx="5" fill="#F0DB4F"/>
+  <rect x="188" y="198" width="120" height="10" rx="5" fill="#F0DB4F"/>
+  <rect x="188" y="224" width="80" height="10" rx="5" fill="#F0DB4F"/>
+
+  <!-- метка JS -->
+  <rect x="188" y="256" width="136" height="46" rx="8" fill="#F0DB4F"/>
+  <text x="256" y="288" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#2B2B24" text-anchor="middle">JS</text>
+
+  <!-- круглая плашка с вилкой в углу -->
+  <circle cx="396" cy="396" r="68" fill="#2B2B24"/>
+  <path d="M380 366 v20 M412 366 v20
+           M372 386 h68 a4 4 0 0 1 4 4 v10 a40 40 0 0 1 -38 40 v20 a6 6 0 0 1 -12 0 v-20 a40 40 0 0 1 -26 -38 v-12 a4 4 0 0 1 4 -4 z"
+        fill="none" stroke="#F0DB4F" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
