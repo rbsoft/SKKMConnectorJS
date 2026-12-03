@@ -1,16 +1,23 @@
-/** Тип драйвера устройства.*/
-export var DeviceType;
-(function (DeviceType) {
-    /**Shtrih.*/
-    DeviceType[DeviceType["Shtrih"] = 1] = "Shtrih";
-    /**1С(4.7).*/
-    DeviceType[DeviceType["Native1C"] = 2] = "Native1C";
-    /**Atol.*/
-    DeviceType[DeviceType["AtolFRv10"] = 3] = "AtolFRv10";
-    /**RrElectro.*/
-    DeviceType[DeviceType["RrElectro"] = 4] = "RrElectro";
-    /**1С(5.0).*/
-    DeviceType[DeviceType["Native1C5000"] = 5] = "Native1C5000";
-    /**Эмулятор.*/
-    DeviceType[DeviceType["EmulatorFR"] = 100] = "EmulatorFR";
-})(DeviceType || (DeviceType = {}));
+/**
+ * Тип драйвера устройства.
+ * @readonly
+ * @enum {number}
+ */
+export const DeviceType = Object.freeze({
+    /** Shtrih. */
+    Shtrih: 1,
+    /** 1С(4.7). */
+    Native1C: 2,
+    /** Atol. */
+    AtolFRv10: 3,
+    /** RrElectro. */
+    RrElectro: 4,
+    /** 1С(5.0). */
+    Native1C5000: 5,
+    /** ККТ-Лаб. */
+    KktLab: 6,
+    /** Торговый баланс. */
+    TorgBalance: 7,
+    /** Эмулятор. */
+    EmulatorFR: 100,
+});

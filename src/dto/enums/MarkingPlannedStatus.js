@@ -1,16 +1,23 @@
-/**Планируемый статус товара при проверке кода маркировки (таблица 105 ФФД). */
-export var MarkingPlannedStatus;
-(function (MarkingPlannedStatus) {
-    /**Не задан (значение по умолчанию в запросе). */
-    MarkingPlannedStatus[MarkingPlannedStatus["NotSpecified"] = 0] = "NotSpecified";
-    /**Реализован. */
-    MarkingPlannedStatus[MarkingPlannedStatus["Sold"] = 1] = "Sold";
-    /**Мерный товар в стадии реализации. */
-    MarkingPlannedStatus[MarkingPlannedStatus["InSale"] = 2] = "InSale";
-    /**Возвращён. */
-    MarkingPlannedStatus[MarkingPlannedStatus["Returned"] = 3] = "Returned";
-    /**Часть товара возвращена. */
-    MarkingPlannedStatus[MarkingPlannedStatus["PartiallyReturned"] = 4] = "PartiallyReturned";
-    /**Статус не изменился. */
-    MarkingPlannedStatus[MarkingPlannedStatus["Unchanged"] = 255] = "Unchanged";
-})(MarkingPlannedStatus || (MarkingPlannedStatus = {}));
+/**
+ * Планируемый статус товара при проверке кода маркировки (таблица 105 ФФД).
+ * @readonly
+ * @enum {number}
+ */
+export const MarkingPlannedStatus = Object.freeze({
+    /** Не задан (значение по умолчанию в запросе). */
+    NotSpecified: 0,
+    /** Реализован. */
+    Sold: 1,
+    /** Мерный товар в стадии реализации. */
+    InSale: 2,
+    /** Возвращён. */
+    Returned: 3,
+    /** Часть товара возвращена. */
+    PartiallyReturned: 4,
+    /** Штучный товар в стадии реализации. */
+    PieceInSale: 5,
+    /** Мерный товар реализован. */
+    MeasuredSold: 6,
+    /** Статус не изменился. */
+    Unchanged: 255,
+});

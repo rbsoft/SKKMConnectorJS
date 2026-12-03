@@ -1,44 +1,47 @@
-/**Тип чека*/
-export var CheckType;
-(function (CheckType) {
-    /**Текст.*/
-    CheckType[CheckType["Text"] = 0] = "Text";
-    /**Продажа (приход).*/
-    CheckType[CheckType["Sale"] = 1] = "Sale";
-    /**Возврат (возврат прихода).*/
-    CheckType[CheckType["SaleReturn"] = 2] = "SaleReturn";
-    /**Покупка (расход).*/
-    CheckType[CheckType["Purchase"] = 3] = "Purchase";
-    /**Возврат покупки (возврат расхода).*/
-    CheckType[CheckType["PurchaseReturn"] = 4] = "PurchaseReturn";
-    /**Чек коррекции прихода.*/
-    CheckType[CheckType["CorrectionSale"] = 5] = "CorrectionSale";
-    /**Чек коррекции возврата прихода.*/
-    CheckType[CheckType["CorrectionSaleReturn"] = 6] = "CorrectionSaleReturn";
-    /**Чек коррекции расхода.*/
-    CheckType[CheckType["CorrectionPurchase"] = 7] = "CorrectionPurchase";
-    /**Чек коррекции возврата расхода.*/
-    CheckType[CheckType["CorrectionPurchaseReturn"] = 8] = "CorrectionPurchaseReturn";
+/**
+ * Тип чека / задания.
+ * @readonly
+ * @enum {number}
+ */
+export const CheckType = Object.freeze({
+    /** Текст. */
+    Text: 0,
+    /** Продажа (приход). */
+    Sale: 1,
+    /** Возврат (возврат прихода). */
+    SaleReturn: 2,
+    /** Покупка (расход). */
+    Purchase: 3,
+    /** Возврат покупки (возврат расхода). */
+    PurchaseReturn: 4,
+    /** Чек коррекции прихода. */
+    CorrectionSale: 5,
+    /** Чек коррекции возврата прихода. */
+    CorrectionSaleReturn: 6,
+    /** Чек коррекции расхода. */
+    CorrectionPurchase: 7,
+    /** Чек коррекции возврата расхода. */
+    CorrectionPurchaseReturn: 8,
     /** Слип. */
-    CheckType[CheckType["Slip"] = 9] = "Slip";
+    Slip: 9,
     /** Фискализация. */
-    CheckType[CheckType["Fiscalization"] = 10] = "Fiscalization";
+    Fiscalization: 10,
     /** Открытие смены. */
-    CheckType[CheckType["OpenShift"] = 11] = "OpenShift";
-    /** Закрытие смены (Z-отчёт). */
-    CheckType[CheckType["CloseShift"] = 12] = "CloseShift";
+    OpenShift: 11,
+    /** Z-отчёт. */
+    CloseShift: 12,
     /** X-отчёт. */
-    CheckType[CheckType["ReportX"] = 13] = "ReportX";
+    ReportX: 13,
     /** Отчёт о состоянии расчётов. */
-    CheckType[CheckType["ReportSettlement"] = 14] = "ReportSettlement";
+    ReportSettlement: 14,
     /** Выемка. */
-    CheckType[CheckType["CashOut"] = 20] = "CashOut";
+    CashOut: 20,
     /** Внесение. */
-    CheckType[CheckType["CashIn"] = 21] = "CashIn";
+    CashIn: 21,
     /** Открытие денежного ящика. */
-    CheckType[CheckType["OpenCashDrawer"] = 22] = "OpenCashDrawer";
+    OpenCashDrawer: 22,
     /** Копия из ФН. */
-    CheckType[CheckType["CopyFromFn"] = 23] = "CopyFromFn";
+    CopyFromFn: 23,
     /** Дубликат документа. */
-    CheckType[CheckType["DocumentCopy"] = 24] = "DocumentCopy";
-})(CheckType || (CheckType = {}));
+    DocumentCopy: 24,
+});

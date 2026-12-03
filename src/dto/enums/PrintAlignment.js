@@ -1,12 +1,15 @@
-/**Выравнивание строки или штрихкода при печати*/
-export var PrintAlignment;
-(function (PrintAlignment) {
-    /**По левому краю.*/
-    PrintAlignment[PrintAlignment["Left"] = 0] = "Left";
-    /**По правому краю.*/
-    PrintAlignment[PrintAlignment["Right"] = 1] = "Right";
-    /**По центру.*/
-    PrintAlignment[PrintAlignment["Center"] = 2] = "Center";
-    /**На всю ширину.*/
-    PrintAlignment[PrintAlignment["Width"] = 3] = "Width";
-})(PrintAlignment || (PrintAlignment = {}));
+/**
+ * Выравнивание строки или штрихкода при печати.
+ * @readonly
+ * @enum {number}
+ */
+export const PrintAlignment = Object.freeze({
+    /** По левому краю. */
+    Left: 0,
+    /** По центру. */
+    Center: 1,
+    /** По правому краю. */
+    Right: 2,
+    /** На всю ширину. */
+    Width: 3,
+});

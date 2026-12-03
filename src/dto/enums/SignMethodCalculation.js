@@ -1,20 +1,23 @@
-/**Признак способа расчёта (тег 1214 ФФД). */
-export var SignMethodCalculation;
-(function (SignMethodCalculation) {
-    /**Не применяется. */
-    SignMethodCalculation[SignMethodCalculation["NotApplicable"] = 0] = "NotApplicable";
-    /**Предоплата полная. */
-    SignMethodCalculation[SignMethodCalculation["FullPrepayment"] = 1] = "FullPrepayment";
-    /**Предоплата частичная. */
-    SignMethodCalculation[SignMethodCalculation["PartialPrepayment"] = 2] = "PartialPrepayment";
-    /**Аванс. */
-    SignMethodCalculation[SignMethodCalculation["Advance"] = 3] = "Advance";
-    /**Полная оплата. */
-    SignMethodCalculation[SignMethodCalculation["FullPayment"] = 4] = "FullPayment";
-    /**Частичная оплата и кредит. */
-    SignMethodCalculation[SignMethodCalculation["PartialPaymentAndCredit"] = 5] = "PartialPaymentAndCredit";
-    /**Передача в кредит. */
-    SignMethodCalculation[SignMethodCalculation["CreditTransfer"] = 6] = "CreditTransfer";
-    /**Оплата кредита. */
-    SignMethodCalculation[SignMethodCalculation["CreditPayment"] = 7] = "CreditPayment";
-})(SignMethodCalculation || (SignMethodCalculation = {}));
+/**
+ * Признак способа расчёта (тег 1214 ФФД).
+ * @readonly
+ * @enum {number}
+ */
+export const SignMethodCalculation = Object.freeze({
+    /** Не применяется. */
+    NotApplicable: 0,
+    /** Предоплата полная. */
+    FullPrepayment: 1,
+    /** Предоплата частичная. */
+    PartialPrepayment: 2,
+    /** Аванс. */
+    Advance: 3,
+    /** Полная оплата. */
+    FullPayment: 4,
+    /** Частичная оплата и кредит. */
+    PartialPaymentAndCredit: 5,
+    /** Передача в кредит. */
+    CreditTransfer: 6,
+    /** Оплата кредита. */
+    CreditPayment: 7,
+});
